@@ -29,7 +29,6 @@ import Todo from '../components/layout/Todo.astro';
 import { getScheduleMap } from '../lib/schedule';
 import { getSite } from '../lib/site';
 import concert from '../assets/photos/concert-conductor.jpg';
-import studio from '../assets/photos/studio-field-trip.jpg';
 import saxes from '../assets/photos/concert-saxophones.jpg';
 
 const site = await getSite();
@@ -148,21 +147,6 @@ const instruments = (await getCollection('instruments')).map(({ id, data }) => (
         </div>
       </div>
     </QuoteBox>
-  </Surface>
-
-  <Surface>
-    <MediaFeature
-      image={studio}
-      alt="Students gathered around an open grand piano, two of them playing it"
-      side="left"
-    >
-      <h2>Beyond the classroom</h2>
-      <p>
-        We also get together outside of lessons, with trips and family events where students and
-        their families learn something new and get to know each other, like our 2025 visit to a
-        recording studio.
-      </p>
-    </MediaFeature>
   </Surface>
 
   <Surface title="Choose an instrument">

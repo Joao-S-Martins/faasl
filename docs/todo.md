@@ -188,7 +188,7 @@ Landscape, at least 2000px wide, people facing the camera or in action, subject 
 - [ ] 🧑 **Full-size originals:** the Drive photos from BAND are 1279px wide (BAND shrinks them), so heroes look soft on large screens. Whoever took them (Nikon Z 30, the 2025 parade, festa and concert) may have the originals.
 - [ ] 🧑 **Still wanted, current:** a rehearsal or lesson (Lessons and Join), a fundraiser dinner (Give), the clubhouse (Contact, Home), a posed full-band photo (Home hero)
 - [ ] 🧑 **Consent check before launch:** students are recognizable in most of the 2025 photos (concert, festa, parade, field trip). Confirm a signed form for each student shown, or swap the photo.
-- [ ] 🧑 **Recording studio field trip (Aug 31, 2025):** on Lessons ("Beyond the classroom") and Impact (programs); a draft write-up is on beta (`event-writeups/2025-08-31-recording-studio-field-trip.md`). Fill in the studio's name, city and who hosted, then publish it.
+- [ ] 🧑 **Recording studio field trip (Aug 31, 2025):** mostly for volunteers, so it's on About ("Get involved", as a volunteer perk), not Lessons; a draft write-up is on beta (`event-writeups/2025-08-31-recording-studio-field-trip.md`). Fill in the studio's name, city and who hosted, then publish it.
 - [ ] **Clubhouse photo** for "Visit us" on the home page: the outside of 844 Alvarado St., landscape, daytime, recognizable from the street
 
 ### Lessons page 🧑

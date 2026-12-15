@@ -5,12 +5,11 @@ import Surface from '../components/blocks/Surface.astro';
 import ButtonRow from '../components/blocks/ButtonRow.astro';
 import Button from '../components/blocks/Button.astro';
 import MediaFeature from '../components/blocks/MediaFeature.astro';
-import PhotoBreak from '../components/blocks/PhotoBreak.astro';
 import PeopleList from '../components/content/PeopleList.astro';
 import { getSite, yearsSince } from '../lib/site';
 import procession from '../assets/photos/procession-flags.jpg';
 import tubas from '../assets/photos/tubas-street.jpg';
-import parade from '../assets/photos/band-flags-wide.jpg';
+import studio from '../assets/photos/studio-field-trip.jpg';
 
 const site = await getSite();
 ---
@@ -78,24 +77,28 @@ const site = await getSite();
     </div>
   </Surface>
 
-  <PhotoBreak
-    image={parade}
-    alt="The whole band on the march, with the American, Portuguese and band flags"
-  />
-
-  <Surface title="Get involved" id="get-involved" align="center">
-    <div class="stack measure">
+  <Surface surface="tint">
+    <MediaFeature
+      image={studio}
+      alt="Band members and families listening as a sound engineer works at a recording studio's mixing console"
+      side="left"
+    >
+      <h2 id="get-involved">Get involved</h2>
       <p>
         Our band runs entirely on volunteers, and there's more to it than music. Help plan our
         fundraiser dinners, tell our story online and in the community, photograph our performances,
         or keep a marching band moving between parades and festivals. If you have skills to share,
         we'd love to hear from you.
       </p>
+      <p>
+        Volunteering comes with a few perks, too: trips and get-togethers with the band family, like
+        our 2025 visit to a recording studio.
+      </p>
       <ButtonRow>
         <Button href="/contact">Contact us</Button>
         <a href="/give">Give</a>
         <a href="/impact">Our impact</a>
       </ButtonRow>
-    </div>
+    </MediaFeature>
   </Surface>
 </PageLayout>
