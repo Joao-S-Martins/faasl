@@ -191,6 +191,32 @@ const groups = [
       }
     }
 
+    /* Desktop: page-size heroes sit inside the content width, below the
+       header (Hero.astro), so the header stays the compact green bar. */
+    @media (width >= 64rem) {
+      :global(.js[data-hero='in']:has(.hero.page)) .site-header {
+        background: var(--color-hunter-green);
+        box-shadow: 0 2px 0 var(--color-gold);
+      }
+
+      :global(.js[data-hero='in']:has(.hero.page)) .site-header::after {
+        content: none;
+      }
+
+      :global(.js[data-hero='in']:has(.hero.page)) .bar {
+        min-height: var(--header-h);
+      }
+
+      :global(.js[data-hero='in']:has(.hero.page)) .brand :global(svg) {
+        width: 40px;
+        height: 40px;
+      }
+
+      :global(.js[data-hero='in']:has(.hero.page)) .name {
+        font-size: 1.25rem;
+      }
+    }
+
     ul {
       margin: 0;
       padding: 0;

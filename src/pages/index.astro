@@ -28,9 +28,9 @@ import Address from '../components/content/Address.astro';
 import Todo from '../components/layout/Todo.astro';
 import { getSite, yearsSince } from '../lib/site';
 import { fillTokens } from '../lib/schedule';
-import bandSteps from '../assets/photos/band-church-steps.jpg';
-import rehearsal from '../assets/photos/students-rehearsal.jpg';
-import young from '../assets/photos/young-members.jpg';
+import bandFull from '../assets/photos/band-parade-full.jpg';
+import rehearsal from '../assets/photos/young-players-concert.jpg';
+import young from '../assets/photos/young-members-laughing.jpg';
 import parade from '../assets/photos/parade-tubas.jpg';
 
 const site = await getSite();
@@ -46,8 +46,8 @@ const number = (text: string) => text.replace(/^about\s+/i, '');
   bare
 >
   <Hero
-    image={bandSteps}
-    alt="The full band in green uniforms on church steps, with flags"
+    image={bandFull}
+    alt="The full band marching down a street in green jackets and white trousers, with its flags"
     surface="green"
   >
     <h1>We've built a community around music</h1>
@@ -84,7 +84,11 @@ const number = (text: string) => text.replace(/^about\s+/i, '');
   />
 
   <Surface surface="tint">
-    <MediaFeature image={rehearsal} alt="Students rehearsing with the conductor" side="left">
+    <MediaFeature
+      image={rehearsal}
+      alt="Young musicians in white uniforms playing in concert"
+      side="left"
+    >
       <h2>Free lessons for ages 8 to 108</h2>
       <p>
         Every lesson we teach is free. Our music teacher, who also teaches in San Leandro schools,
@@ -122,7 +126,11 @@ const number = (text: string) => text.replace(/^about\s+/i, '');
   </Surface>
 
   <Surface surface="tint">
-    <MediaFeature image={young} alt="Young members of the band in uniform" side="right">
+    <MediaFeature
+      image={young}
+      alt="Young band members in caps and green jackets, laughing at a parade"
+      side="right"
+    >
       <h2>A band for every age and skill level</h2>
       <p>
         Our volunteer band is a mixed-age group of {impact.bandMusicians} musicians. Younger

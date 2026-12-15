@@ -12,7 +12,7 @@ import Todo from '../../components/layout/Todo.astro';
 import { getEventPages, type EventPage } from '../../lib/events';
 import { formatEventWhen, formatLongDate, localDateOf } from '../../lib/format';
 import { getSite } from '../../lib/site';
-import fallbackImage from '../../assets/photos/band-church-steps.jpg';
+import fallbackImage from '../../assets/photos/band-parade-full.jpg';
 
 export async function getStaticPaths() {
   const pages = await getEventPages();

@@ -51,7 +51,7 @@ const placeholder = !image && !isProduction;
       alt={alt}
       width={2000}
       widths={[640, 1000, 1600, 2000]}
-      sizes="100vw"
+      sizes={size === 'page' ? '(width >= 64rem) 70rem, 100vw' : '100vw'}
       quality={70}
       loading="eager"
       fetchpriority="high"
@@ -158,6 +158,21 @@ const placeholder = !image && !isProduction;
 
       .page .box {
         margin-top: -5rem;
+        margin-left: calc(max(var(--gutter), (100% - var(--content-width)) / 2) + var(--space-l));
+      }
+
+      /* Page heroes keep to the content width, below the compact header,
+         with the page's background as margin (owner, Dec 2026). Home stays
+         full width. */
+      .page {
+        padding-top: calc(var(--header-h) + var(--space-l));
+      }
+
+      .page .photo {
+        width: min(100% - 2 * var(--gutter), var(--content-width));
+        height: clamp(16rem, 42svh, 26rem);
+        margin-inline: auto;
+        border-radius: var(--r-box);
       }
     }
   }

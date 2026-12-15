@@ -182,11 +182,13 @@ Landscape, at least 2000px wide, people facing the camera or in action, subject 
 - [ ] **Contact** hero: the clubhouse at 844 Alvarado St. from the street (the same photo works for "Visit us" on Home)
 - [x] **About** hero: the procession with flag bearers (`procession-flags.jpg`); a historical or founders' photo would still be ideal
 - [x] **Events** hero: the band marching with the Portuguese flag (`parade-flags-street.jpg`)
-- [ ] **Join** hero: fine for now (growing-together); a current rehearsal shot would be stronger
+- [x] **Join** hero: mixed ages marching (`mixed-ages-marching.jpg`, May 2025); a current rehearsal shot would be stronger
 - [ ] Musicians and the 404 page don't need heroes
-- [ ] 🧑 **Full-size originals:** the Drive photos from BAND are 1279px wide (BAND shrinks them), so heroes look soft on large screens. Whoever took them (Nikon Z 30, Sept 2025 festa and parade) may have the originals.
-- [ ] 🧑 **Consent check for the Dec 2026 photos:** students are recognizable in `concert-saxophones.jpg` (Lessons, "Your teacher"), `side-by-side.jpg` (Impact hero) and `parade-tubas.jpg` (Home). Confirm signed forms before launch, or swap them.
-- [ ] 🧑 **Recording studio visit (Aug 2025, 26 photos in Drive):** what was it? It could be a great Impact or Lessons photo or a write-up, once we know the story.
+- [x] 🤖 **Only current photos (owner, Dec 2026):** many musicians in the older photos have left, so every site photo now comes from 2025 (May 25 parade, June 14 festa, Sept 21 concert, Aug 31 studio field trip). Keep it that way: replace photos as the band changes, and leave out undated ones (the church-steps set in Drive has no date).
+- [ ] 🧑 **Full-size originals:** the Drive photos from BAND are 1279px wide (BAND shrinks them), so heroes look soft on large screens. Whoever took them (Nikon Z 30, the 2025 parade, festa and concert) may have the originals.
+- [ ] 🧑 **Still wanted, current:** a rehearsal or lesson (Lessons and Join), a fundraiser dinner (Give), the clubhouse (Contact, Home), a posed full-band photo (Home hero)
+- [ ] 🧑 **Consent check before launch:** students are recognizable in most of the 2025 photos (concert, festa, parade, field trip). Confirm a signed form for each student shown, or swap the photo.
+- [ ] 🧑 **Recording studio field trip (Aug 31, 2025):** on Lessons ("Beyond the classroom") and Impact (programs); a draft write-up is on beta (`event-writeups/2025-08-31-recording-studio-field-trip.md`). Fill in the studio's name, city and who hosted, then publish it.
 - [ ] **Clubhouse photo** for "Visit us" on the home page: the outside of 844 Alvarado St., landscape, daytime, recognizable from the street
 
 ### Lessons page 🧑

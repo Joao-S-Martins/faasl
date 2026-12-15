@@ -9,8 +9,8 @@ import PhotoBreak from '../components/blocks/PhotoBreak.astro';
 import PeopleList from '../components/content/PeopleList.astro';
 import { getSite, yearsSince } from '../lib/site';
 import procession from '../assets/photos/procession-flags.jpg';
-import gym from '../assets/photos/concert-band-gym.jpg';
-import parade from '../assets/photos/parade-carnival.jpg';
+import tubas from '../assets/photos/tubas-street.jpg';
+import parade from '../assets/photos/band-flags-wide.jpg';
 
 const site = await getSite();
 ---
@@ -34,8 +34,8 @@ const site = await getSite();
 
   <Surface>
     <MediaFeature
-      image={gym}
-      alt="The band in white uniforms in concert, the conductor on a riser"
+      image={tubas}
+      alt="Tubas and saxophones leading the band down a residential street"
       side="right"
     >
       <h2 id="our-story">Our story</h2>
@@ -78,7 +78,10 @@ const site = await getSite();
     </div>
   </Surface>
 
-  <PhotoBreak image={parade} alt="The band marching through a street fair" />
+  <PhotoBreak
+    image={parade}
+    alt="The whole band on the march, with the American, Portuguese and band flags"
+  />
 
   <Surface title="Get involved" id="get-involved" align="center">
     <div class="stack measure">

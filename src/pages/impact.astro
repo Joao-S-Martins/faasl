@@ -5,8 +5,8 @@ import Hero from '../components/blocks/Hero.astro';
 import Surface from '../components/blocks/Surface.astro';
 import Columns from '../components/blocks/Columns.astro';
 import PhotoBreak from '../components/blocks/PhotoBreak.astro';
-import growing from '../assets/photos/growing-together.jpg';
-import bandSteps from '../assets/photos/band-church-steps.jpg';
+import marching from '../assets/photos/band-marching-leader.jpg';
+import members from '../assets/photos/members-standing.jpg';
 import sideBySide from '../assets/photos/side-by-side.jpg';
 import { Image } from 'astro:assets';
 import DetailList from '../components/blocks/DetailList.astro';
@@ -78,8 +78,8 @@ const cities = site.areaServed.join(', ');
       </div>
       <div class="stack">
         <Image
-          src={bandSteps}
-          alt="The whole band in green uniforms on church steps, from the youngest to the oldest"
+          src={members}
+          alt="Band members of different ages in uniform, gathered before a parade"
           width={800}
           widths={[400, 800]}
           sizes="(width >= 64rem) 32rem, 100vw"
@@ -115,11 +115,18 @@ const cities = site.areaServed.join(', ');
           <strong>Community dinners:</strong> fundraiser dinners throughout the year that bring
           people together and support the programs.
         </li>
+        <li>
+          <strong>Field trips:</strong> educational trips that show students music beyond the band
+          room, such as our 2025 visit to a professional recording studio.
+        </li>
       </ul>
     </div>
   </Surface>
 
-  <PhotoBreak image={growing} alt="Musicians of different ages marching and playing together" />
+  <PhotoBreak
+    image={marching}
+    alt="The band marching down a street, horns and tubas in the front rows"
+  />
 
   <Surface surface="tint">
     <Columns>

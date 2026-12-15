@@ -28,7 +28,8 @@ import Testimonial from '../components/content/Testimonial.astro';
 import Todo from '../components/layout/Todo.astro';
 import { getScheduleMap } from '../lib/schedule';
 import { getSite } from '../lib/site';
-import rehearsal from '../assets/photos/students-rehearsal.jpg';
+import concert from '../assets/photos/concert-conductor.jpg';
+import studio from '../assets/photos/studio-field-trip.jpg';
 import saxes from '../assets/photos/concert-saxophones.jpg';
 
 const site = await getSite();
@@ -48,7 +49,12 @@ const instruments = (await getCollection('instruments')).map(({ id, data }) => (
   hero
   bare
 >
-  <Hero image={rehearsal} alt="Students rehearsing with the conductor" size="page" surface="tint">
+  <Hero
+    image={concert}
+    alt="Students in white uniforms playing a concert, the conductor in front"
+    size="page"
+    surface="tint"
+  >
     <h1>Free Music Lessons</h1>
     <p class="sub">for ages 8 and up, in San Leandro</p>
   </Hero>
@@ -142,6 +148,21 @@ const instruments = (await getCollection('instruments')).map(({ id, data }) => (
         </div>
       </div>
     </QuoteBox>
+  </Surface>
+
+  <Surface>
+    <MediaFeature
+      image={studio}
+      alt="Students listening as a sound engineer works at a recording studio's mixing console"
+      side="left"
+    >
+      <h2>Beyond the classroom</h2>
+      <p>
+        Students also learn how music is made outside the band room. On field trips, like our 2025
+        visit to a professional recording studio, they see how the music they hear every day is
+        recorded, mixed and produced.
+      </p>
+    </MediaFeature>
   </Surface>
 
   <Surface title="Choose an instrument">

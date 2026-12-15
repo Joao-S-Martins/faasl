@@ -13,8 +13,8 @@ import PeopleList from '../components/content/PeopleList.astro';
 import Testimonial from '../components/content/Testimonial.astro';
 import { getScheduleMap } from '../lib/schedule';
 import { getSite } from '../lib/site';
-import growing from '../assets/photos/growing-together.jpg';
-import church from '../assets/photos/band-in-church.jpg';
+import growing from '../assets/photos/mixed-ages-marching.jpg';
+import festa from '../assets/photos/festa-saxes.jpg';
 import trumpets from '../assets/photos/veteran-trumpets.jpg';
 
 const site = await getSite();
@@ -30,7 +30,7 @@ const s = await getScheduleMap();
 >
   <Hero
     image={growing}
-    alt="Musicians of different ages marching and playing together in uniform"
+    alt="Musicians of different ages marching and playing together, tubas in front"
     size="page"
     surface="tint"
   >
@@ -57,8 +57,8 @@ const s = await getScheduleMap();
 
   <Surface>
     <MediaFeature
-      image={church}
-      alt="The band in green uniforms performing inside a church"
+      image={festa}
+      alt="Saxophone and euphonium players performing at an outdoor festa"
       side="left"
     >
       <h2 id="what-we-play">What we play</h2>

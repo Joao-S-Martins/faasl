@@ -9,26 +9,26 @@ draft: true
 # The sample borrows site photos from src/assets/photos; a real write-up keeps
 # its photos in a folder named like this file, e.g. ./2026-05-17-sample-spring-concert/
 gallery:
-  - image: ../../assets/photos/concert-band-gym.jpg
-    alt: The band in white uniforms playing in a gym, the conductor on a riser
+  - image: ../../assets/photos/concert-conductor.jpg
+    alt: Students in white uniforms playing a concert, the conductor in front
     caption: The full band on stage for the spring concert.
   - video: /media/events/2026-05-17-sample-spring-concert/sample-clip.mp4
     poster: ./2026-05-17-sample-spring-concert/sample-clip-poster.jpg
     alt: A slow pan across the band during the concert
     caption: A few seconds of the concert (a sample clip made from a photo).
-  - image: ../../assets/photos/brass-close-up.jpg
-    alt: Close-up of brass players reading their music
+  - image: ../../assets/photos/parade-brass.jpg
+    alt: Saxophones and trumpets marching, a Portuguese flag behind
     caption: The brass section.
-  - image: ../../assets/photos/young-members.jpg
-    alt: Young band members in uniform
+  - image: ../../assets/photos/young-members-laughing.jpg
+    alt: Young band members in caps and green jackets, laughing
     caption: Our youngest members played their first concert.
-  - image: ../../assets/photos/growing-together.jpg
-    alt: Older and younger musicians playing side by side
-  - image: ../../assets/photos/band-in-church.jpg
-    alt: The band performing inside a church
-    caption: An encore in the church hall.
-  - image: ../../assets/photos/students-rehearsal.jpg
-    alt: Students rehearsing with their instruments
+  - image: ../../assets/photos/mixed-ages-marching.jpg
+    alt: Musicians of different ages marching together, tubas in front
+  - image: ../../assets/photos/festa-saxes.jpg
+    alt: Saxophone and euphonium players performing outdoors
+    caption: An encore outside after the concert.
+  - image: ../../assets/photos/young-players-concert.jpg
+    alt: Young musicians in white uniforms playing in concert
     caption: Rehearsing the week before.
 ---
 

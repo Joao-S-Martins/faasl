@@ -4,7 +4,7 @@ import Hero from '../components/blocks/Hero.astro';
 import Surface from '../components/blocks/Surface.astro';
 import Columns from '../components/blocks/Columns.astro';
 import MediaFeature from '../components/blocks/MediaFeature.astro';
-import young from '../assets/photos/young-members.jpg';
+import young from '../assets/photos/young-brass.jpg';
 import smiling from '../assets/photos/smiling-members.jpg';
 import ButtonRow from '../components/blocks/ButtonRow.astro';
 import Button from '../components/blocks/Button.astro';
@@ -97,7 +97,11 @@ const ways = [
 
   {shownGifts.length > 0 && (
     <Surface>
-      <MediaFeature image={young} alt="Two young band members in uniform, smiling" side="right">
+      <MediaFeature
+        image={young}
+        alt="A young saxophonist and trombonist playing side by side"
+        side="right"
+      >
         <h2 id="what-your-gift-does">What your gift does</h2>
         <Todo block>test amounts: review the gift amounts (docs/todo.md)</Todo>
         <ul class="gifts">
