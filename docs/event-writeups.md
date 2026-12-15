@@ -10,7 +10,7 @@ Related: the Gallery entry in the component catalog (`/design/components`, beta)
 
 - **The event keeps its page** (`/events/<name>`) after it has passed. Past events without a write-up drop off at the weekly refresh.
 - **A "What happened" section** with your text.
-- **A "Photos and video" grid**: square thumbnails, 2 across on phones, 3 on tablets, 4 on desktops, each with an optional caption.
+- **A "Photos" grid** ("Photos and video" when there's a clip): square thumbnails, 2 across on phones, 3 on tablets, 4 on desktops, each with an optional caption.
 - **A full-screen lightbox:** tap a thumbnail to open it, swipe or use the arrow keys between slides, pinch or double-tap to zoom photos. Clips play there with the browser's own controls, and stop when you swipe away.
 - **Search engines see everything:** each thumbnail is a plain link to the full photo, with its alt text and caption in the page.
 - **The share image** for Facebook, texts and Google is the write-up's `cover`, or else its first photo.

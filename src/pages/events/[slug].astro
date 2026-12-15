@@ -30,6 +30,8 @@ const isUpcoming = Boolean(event);
 const isFundraiser = event?.calendar.id === 'social';
 const Content = writeup ? (await render(writeup)).Content : undefined;
 const gallery = writeup?.data.gallery ?? [];
+// "Photos and video" only when there's a clip.
+const galleryTitle = gallery.some((item) => 'video' in item) ? 'Photos and video' : 'Photos';
 // The share image: the write-up's cover, else its first photo.
 const firstPhoto = gallery.find((item) => 'image' in item);
 const shareImage =
@@ -107,8 +109,8 @@ const structuredData =
   )}
 
   {gallery.length > 0 && (
-    <Surface title="Photos and video">
-      <Gallery items={gallery} label={`Photos and video from ${title}`} />
+    <Surface title={galleryTitle}>
+      <Gallery items={gallery} label={`${galleryTitle} from ${title}`} />
     </Surface>
   )}
 
