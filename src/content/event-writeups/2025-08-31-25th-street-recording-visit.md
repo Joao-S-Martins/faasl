@@ -10,23 +10,17 @@ gallery:
   - image: ./2025-08-31-25th-street-recording-visit/01-control-room.jpg
     alt: Band members and students filling the studio's control room
     caption: First stop, the control room.
-  - image: ./2025-08-31-25th-street-recording-visit/03-live-room.jpg
+  - image: ./2025-08-31-25th-street-recording-visit/02-live-room.jpg
     alt: The group in the live room, guitars hanging on the wood-slat wall
     caption: The live room, where the musicians play.
-  - image: ./2025-08-31-25th-street-recording-visit/04-at-the-piano.jpg
-    alt: Students gathered around an open grand piano, two of them playing it
+  - image: ./2025-08-31-25th-street-recording-visit/03-at-the-piano.jpg
+    alt: Students gathered around the grand piano, smiling as one of them plays
     caption: Trying out the studio's grand piano.
-  - image: ./2025-08-31-25th-street-recording-visit/05-around-the-piano.jpg
-    alt: The group crowding around the grand piano to look inside
-  - image: ./2025-08-31-25th-street-recording-visit/06-engineer-at-work.jpg
+  - image: ./2025-08-31-25th-street-recording-visit/04-engineer-at-work.jpg
     alt: A sound engineer at the mixing console, the group listening behind him
     caption: How a recording comes together.
-  - image: ./2025-08-31-25th-street-recording-visit/07-listening-back.jpg
-    alt: The group listening in the control room, the console in front
-  - image: ./2025-08-31-25th-street-recording-visit/08-live-room-group.jpg
-    alt: The whole group standing together in the live room
-  - image: ./2025-08-31-25th-street-recording-visit/09-group-photo.jpg
-    alt: Group photo of everyone who came, in the control room
+  - image: ./2025-08-31-25th-street-recording-visit/05-group-photo.jpg
+    alt: Group photo of everyone who came, smiling in the live room
     caption: Everyone who came along.
 ---
 
