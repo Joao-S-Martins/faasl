@@ -29,7 +29,7 @@ import Todo from '../components/layout/Todo.astro';
 import { getScheduleMap } from '../lib/schedule';
 import { getSite } from '../lib/site';
 import rehearsal from '../assets/photos/students-rehearsal.jpg';
-import gym from '../assets/photos/concert-band-gym.jpg';
+import saxes from '../assets/photos/concert-saxophones.jpg';
 
 const site = await getSite();
 const s = await getScheduleMap();
@@ -115,8 +115,8 @@ const instruments = (await getCollection('instruments')).map(({ id, data }) => (
 
   <Surface>
     <MediaFeature
-      image={gym}
-      alt="The concert band rehearsing with the conductor"
+      image={saxes}
+      alt="Young saxophone and clarinet players in white uniforms at a concert"
       side="right"
       tone="tint"
     >

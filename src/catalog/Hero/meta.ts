@@ -36,6 +36,12 @@ export default defineMeta(Hero, {
       default: 'center 30%',
       description: 'Where to keep the subject when the photo is cropped on phones.',
     },
+    focusWide: {
+      values: 'CSS object-position',
+      default: 'center',
+      description:
+        'The same for tablets and up, where the photo is a wide, short strip; close-ups need it to keep faces in view.',
+    },
   },
   slot: "The box content: the page's h1, a .sub line, a short paragraph.",
   examples: [

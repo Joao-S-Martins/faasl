@@ -7,6 +7,7 @@ import Columns from '../components/blocks/Columns.astro';
 import PhotoBreak from '../components/blocks/PhotoBreak.astro';
 import growing from '../assets/photos/growing-together.jpg';
 import bandSteps from '../assets/photos/band-church-steps.jpg';
+import sideBySide from '../assets/photos/side-by-side.jpg';
 import { Image } from 'astro:assets';
 import DetailList from '../components/blocks/DetailList.astro';
 import Testimonial from '../components/content/Testimonial.astro';
@@ -25,9 +26,11 @@ const cities = site.areaServed.join(', ');
   bare
 >
   <Hero
+    image={sideBySide}
+    alt="A young horn player and an experienced trumpeter playing side by side"
+    focusWide="center 8%"
     size="page"
     surface="tint"
-    needs="students in a lesson with the teacher, or young and older musicians side by side"
   >
     <h1>Our Impact</h1>
     <p class="sub">{`free music education and community music since ${site.foundingYear}`}</p>

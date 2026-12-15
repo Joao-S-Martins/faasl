@@ -4,8 +4,8 @@ import Hero from '../components/blocks/Hero.astro';
 import Surface from '../components/blocks/Surface.astro';
 import EventList from '../components/content/EventList.astro';
 import CalendarLink from '../components/content/CalendarLink.astro';
-import parade from '../assets/photos/parade-carnival.jpg';
-import gym from '../assets/photos/concert-band-gym.jpg';
+import parade from '../assets/photos/parade-flags-street.jpg';
+import festa from '../assets/photos/festa-conductor.jpg';
 import Columns from '../components/blocks/Columns.astro';
 import PhotoBreak from '../components/blocks/PhotoBreak.astro';
 import { getEventPages } from '../lib/events';
@@ -23,7 +23,12 @@ const pastWriteups = (await getEventPages())
   hero
   bare
 >
-  <Hero image={parade} alt="The band marching at a street fair" size="page" surface="tint">
+  <Hero
+    image={parade}
+    alt="The band marching down a street in green jackets and white trousers, a Portuguese flag behind"
+    size="page"
+    surface="tint"
+  >
     <h1>Events</h1>
     <p class="sub">dinners, parades and concerts</p>
   </Hero>
@@ -56,7 +61,10 @@ const pastWriteups = (await getEventPages())
     </div>
   </Surface>
 
-  <PhotoBreak image={gym} alt="The band in concert, the conductor on a riser" />
+  <PhotoBreak
+    image={festa}
+    alt="The conductor leading the band at an outdoor festa, under strings of colored flags"
+  />
 
   <Surface title="Performances" id="performances" surface="tint">
     <Columns split="wide-start">

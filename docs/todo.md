@@ -177,13 +177,16 @@ Built in this order, each reviewed on a preview URL:
 
 ### Photos 🧑
 Landscape, at least 2000px wide, people facing the camera or in action, subject in the upper middle (the title box covers the bottom). Pages without one show a striped placeholder naming the photo on beta.
-- [ ] **Give** hero: a fundraiser dinner, or the band performing for the community (warm, people smiling)
-- [ ] **Impact** hero: students in a lesson with the teacher, or young and older musicians side by side
+- [x] **Give** hero: three members smiling at a parade (`smiling-members.jpg`, Drive "Website Pictures", Dec 2026); a fundraiser dinner would still be ideal
+- [x] **Impact** hero: a young horn player beside an experienced trumpeter at a festa (`side-by-side.jpg`)
 - [ ] **Contact** hero: the clubhouse at 844 Alvarado St. from the street (the same photo works for "Visit us" on Home)
-- [ ] **About** hero: a photo of its own (it reuses Home's church-steps photo); a historical or founders' photo would be ideal
-- [ ] **Events** hero: a photo of its own (it reuses the parade photo from Home); a concert or festival shot
+- [x] **About** hero: the procession with flag bearers (`procession-flags.jpg`); a historical or founders' photo would still be ideal
+- [x] **Events** hero: the band marching with the Portuguese flag (`parade-flags-street.jpg`)
 - [ ] **Join** hero: fine for now (growing-together); a current rehearsal shot would be stronger
 - [ ] Musicians and the 404 page don't need heroes
+- [ ] 🧑 **Full-size originals:** the Drive photos from BAND are 1279px wide (BAND shrinks them), so heroes look soft on large screens. Whoever took them (Nikon Z 30, Sept 2025 festa and parade) may have the originals.
+- [ ] 🧑 **Consent check for the Dec 2026 photos:** students are recognizable in `concert-saxophones.jpg` (Lessons, "Your teacher"), `side-by-side.jpg` (Impact hero) and `parade-tubas.jpg` (Home). Confirm signed forms before launch, or swap them.
+- [ ] 🧑 **Recording studio visit (Aug 2025, 26 photos in Drive):** what was it? It could be a great Impact or Lessons photo or a write-up, once we know the story.
 - [ ] **Clubhouse photo** for "Visit us" on the home page: the outside of 844 Alvarado St., landscape, daytime, recognizable from the street
 
 ### Lessons page 🧑

@@ -22,6 +22,9 @@ interface Props {
   surface?: 'plain' | 'tint' | 'green';
   /** Where to keep the photo's subject when it's cropped on phones. */
   focus?: string;
+  /** The same for wider screens (tablet and up), where the photo is a wide,
+      short strip. Close-up photos need it to keep faces in view. */
+  focusWide?: string;
 }
 
 const {
@@ -31,6 +34,7 @@ const {
   size = 'home',
   surface = 'plain',
   focus = 'center 30%',
+  focusWide = 'center',
 } = Astro.props;
 const placeholder = !image && !isProduction;
 ---
@@ -39,7 +43,7 @@ const placeholder = !image && !isProduction;
   class:list={['hero', size, surface]}
   data-landing
   data-on={surface === 'green' ? 'dark' : 'light'}
-  style={`--focus-point: ${focus}`}
+  style={`--focus-point: ${focus}; --focus-wide: ${focusWide}`}
 >
   {image ? (
     <Image
@@ -141,7 +145,7 @@ const placeholder = !image && !isProduction;
 
     @media (width >= 40rem) {
       .photo {
-        object-position: center;
+        object-position: var(--focus-wide);
       }
     }
 

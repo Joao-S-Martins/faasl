@@ -15,7 +15,7 @@ import { getScheduleMap } from '../lib/schedule';
 import { getSite } from '../lib/site';
 import growing from '../assets/photos/growing-together.jpg';
 import church from '../assets/photos/band-in-church.jpg';
-import brass from '../assets/photos/brass-close-up.jpg';
+import trumpets from '../assets/photos/veteran-trumpets.jpg';
 
 const site = await getSite();
 const s = await getScheduleMap();
@@ -110,7 +110,11 @@ const s = await getScheduleMap();
   </Surface>
 
   <Surface surface="tint">
-    <MediaFeature image={brass} alt="Brass and saxophone players reading their music" side="right">
+    <MediaFeature
+      image={trumpets}
+      alt="A longtime member playing trumpet with the band at an outdoor festa"
+      side="right"
+    >
       <h2 id="coming-back">Coming back to music, or starting fresh?</h2>
       <p>
         That instrument in the back of your closet still has music in it. Many of our members

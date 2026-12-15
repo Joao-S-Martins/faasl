@@ -5,6 +5,7 @@ import Surface from '../components/blocks/Surface.astro';
 import Columns from '../components/blocks/Columns.astro';
 import MediaFeature from '../components/blocks/MediaFeature.astro';
 import young from '../assets/photos/young-members.jpg';
+import smiling from '../assets/photos/smiling-members.jpg';
 import ButtonRow from '../components/blocks/ButtonRow.astro';
 import Button from '../components/blocks/Button.astro';
 import EventList from '../components/content/EventList.astro';
@@ -70,9 +71,11 @@ const ways = [
   bare
 >
   <Hero
+    image={smiling}
+    alt="Three band members in green uniforms smiling at a parade, the band's banner behind them"
+    focusWide="center 25%"
     size="page"
     surface="tint"
-    needs="a fundraiser dinner, or the band performing for the community (warm, people smiling)"
   >
     <h1>Support the Band</h1>
     <p class="sub">keep music free for our community</p>

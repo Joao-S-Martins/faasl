@@ -31,7 +31,7 @@ import { fillTokens } from '../lib/schedule';
 import bandSteps from '../assets/photos/band-church-steps.jpg';
 import rehearsal from '../assets/photos/students-rehearsal.jpg';
 import young from '../assets/photos/young-members.jpg';
-import parade from '../assets/photos/parade-carnival.jpg';
+import parade from '../assets/photos/parade-tubas.jpg';
 
 const site = await getSite();
 const impact = (await getEntry('impact', 'current'))!.data;
@@ -163,7 +163,7 @@ const number = (text: string) => text.replace(/^about\s+/i, '');
     <LinkMore href="/events">All events</LinkMore>
   </Surface>
 
-  <PhotoBreak image={parade} alt="The band marching in a parade" />
+  <PhotoBreak image={parade} alt="Tubas, horns and drums marching in a parade" />
 
   <Surface title="Our leadership">
     <PeopleList
