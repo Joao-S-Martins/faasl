@@ -156,6 +156,23 @@ const slides = await Promise.all(
       });
     });
 
+    // The back button (or back swipe) closes the lightbox instead of leaving
+    // the page: opening adds a history entry, closing removes it again.
+    let closedByBack = false;
+    const onPopState = () => {
+      closedByBack = true;
+      lightbox.pswp?.close();
+    };
+    lightbox.on('afterInit', () => {
+      closedByBack = false;
+      history.pushState({ lightbox: true }, '');
+      window.addEventListener('popstate', onPopState);
+    });
+    lightbox.on('close', () => {
+      window.removeEventListener('popstate', onPopState);
+      if (!closedByBack && history.state?.lightbox) history.back();
+    });
+
     lightbox.init();
   }
 </script>
